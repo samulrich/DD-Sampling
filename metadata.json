@@ -1,0 +1,5 @@
+{
+  "name": "V2 of DD Drillhole Sampling",
+  "description": "Updated Diamond log, removing the condition and recovery components of aircore and RC drilling",
+  "requestFramePermissions": []
+}
